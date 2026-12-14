@@ -18,6 +18,31 @@ Especializado en la administración de infraestructura, virtualización, redes y
 
 ## 🛠️ Proyectos destacados
 
+### Mesa de Ayuda · Web interna de atención a usuarios
+
+Aplicación web que desarrollé e integré para el área de **Mesa de Ayuda**: reúne en una sola pantalla lo que el agente necesita para atender a un usuario de una plataforma online con dos sitios.
+
+- 🎯 **Problema:** para responder una consulta, el agente tenía que buscar los datos en distintos sistemas y bases, y redactar a mano las respuestas más repetidas.
+- ✅ **Solución:** un único buscador (DNI, CUIT/CUIL, usuario, nombre, mail o teléfono) que consulta los dos sitios y abre la **ficha completa** del usuario: datos, estado de la cuenta, accesos, movimientos y documentos. Suma gestión de cuentas por estado, reportes y **respuestas que se completan solas** con los datos del usuario.
+- 🔒 **Seguro por diseño:** login propio con contraseñas hasheadas (PBKDF2), límite de intentos por IP, HTTPS, consultas SQL parametrizadas y doble confirmación antes de cambiar un estado.
+- 📋 **Trazabilidad:** cada acción de los agentes queda registrada y se puede seguir **en vivo** desde una consola en el servidor.
+- 🚀 **En producción:** corre como servicio de Windows, con un script de instalación y actualización, e incluye una guía de uso con buscador para los agentes.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafael-gonzalez-ARG/rafael-gonzalez-ARG/assets/proyectos/mesa-de-ayuda/img/02-busqueda-ficha.png" alt="Mesa de Ayuda: búsqueda por CUIT/CUIL y ficha del usuario" width="80%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafael-gonzalez-ARG/rafael-gonzalez-ARG/assets/proyectos/mesa-de-ayuda/img/03-gestion-cuentas.png" alt="Mesa de Ayuda: gestión de cuentas por estado" width="49%" />
+  <img src="https://raw.githubusercontent.com/rafael-gonzalez-ARG/rafael-gonzalez-ARG/assets/proyectos/mesa-de-ayuda/img/04-respuestas.png" alt="Mesa de Ayuda: respuestas que se completan con los datos del usuario" width="49%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafael-gonzalez-ARG/rafael-gonzalez-ARG/assets/proyectos/mesa-de-ayuda/img/01-ingreso.png" alt="Mesa de Ayuda: pantalla de ingreso" width="49%" />
+</p>
+
+<sub>Capturas en modo demostración: los usuarios son inventados y se reemplazaron la marca y los nombres de los sitios.</sub>
+
+**Stack:** C# · ASP.NET Core 8 (Minimal API) · SQL Server · JavaScript · HTML/CSS · PowerShell · Windows Server
+
 ### CAT · TeamViewer Sync
 
 Herramienta que construí para automatizar el alta y el mantenimiento de terminales en **TeamViewer** a partir de los correos de texto plano que llegan con los cambios.
@@ -129,7 +154,10 @@ Implementé copias de seguridad de **imagen completa** de los puestos de trabajo
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" alt="PowerShell" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash / Batch" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" width="40" height="40" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
 </p>
 
 ### 📊 Observabilidad, Monitoreo y Control de Versiones
